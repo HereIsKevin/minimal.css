@@ -28,6 +28,6 @@
         "html-minifier": "^4.0.0",
         "postcss-cli": "^8.1.0",
         "sass": "^1.26.10",
-        "terser": "^5.3.8"
+        "terser": "^5.51.3"
     }
 }
